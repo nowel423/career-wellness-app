@@ -86,7 +86,7 @@ In renderDetails() after career info:
 In renderDetails() job opportunities section:
 
 {career.jobs.map((job, i) => {
-  const indeedLink = `${AFFILIATE_CONFIG.affiliates.indeed.jobCategories[career.name] || 'https://indeed.com'}&utm_source=careerWellnessFinder&utm_campaign=${career.name.replace(' ', '_')}`;
+  const indeedLink = `${AFFILIATE_CONFIG.affiliates.indeed.jobCategories[career.name] || 'https://indeed.com'}&utm_source=careerWellnessFinder&utm_campaign=${career.name.replaceAll(' ', '_')}`;
   
   return (
     <a key={i} 

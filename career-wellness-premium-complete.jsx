@@ -921,7 +921,7 @@ NEXT STEPS
                 <button onClick={() => {
                   const element = document.createElement('a');
                   element.setAttribute('href', 'data:text/plain;charset=utf-8,' + encodeURIComponent(resumeContent));
-                  element.setAttribute('download', `${career.name.replace(' ', '_')}_Resume.txt`);
+                  element.setAttribute('download', `${career.name.replaceAll(' ', '_')}_Resume.txt`);
                   element.style.display = 'none';
                   document.body.appendChild(element);
                   element.click();
